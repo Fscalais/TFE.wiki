@@ -50,18 +50,18 @@ Base de Données (MongoDB) :
 
 Les informations des utilisateurs (profils, historique de matchmaking) seront stockées de manière sécurisée et optimisée pour un accès rapide.
 ## 5. Modalités de Livraison
-Phases du Projet
-Phase 1 : Étude de Faisabilité – Analyse des jeux compatibles, tests d’API, et étude de l’interface overlay.
-Phase 2 : Développement Front-end et Back-end – Création de l'interface utilisateur et des services backend pour gérer le matchmaking.
-Phase 3 : Intégration des Statistiques de Jeu – Liaison avec les API de statistiques pour enrichir les profils.
-Phase 4 : Tests et Déploiement – Tests d’utilisabilité et correction des bugs, avant le déploiement final.
-Livrables
-Prototype fonctionnel : Overlay opérationnel avec matchmaking de base.
-Documentation : Explication des choix technologiques, guide d'installation, et manuel utilisateur.
-Rapport final : Rapport complet détaillant les étapes, les résultats, et les potentielles améliorations.
+Phases du Projet  
+Phase 1 : Étude de Faisabilité – Analyse des jeux compatibles, tests d’API, et étude de l’interface overlay.  
+Phase 2 : Développement Front-end et Back-end – Création de l'interface utilisateur et des services backend pour gérer le matchmaking.  
+Phase 3 : Intégration des Statistiques de Jeu – Liaison avec les API de statistiques pour enrichir les profils.  
+Phase 4 : Tests et Déploiement – Tests d’utilisabilité et correction des bugs, avant le déploiement final.  
+Livrables  
+Prototype fonctionnel : Overlay opérationnel avec matchmaking de base.  
+Documentation : Explication des choix technologiques, guide d'installation, et manuel utilisateur.  
+Rapport final : Rapport complet détaillant les étapes, les résultats, et les potentielles améliorations.  
 ## 6. Contraintes et Limitations
-Disponibilité des API : La récupération des données de performance dépend de l'accès aux API de jeu (Riot Games, Valorant Tracker, etc.).
-Performance de l'Overlay : L'overlay doit être léger pour ne pas impacter la performance du jeu.
-Confidentialité des Données : La gestion des données utilisateur devra respecter les standards de sécurité et de confidentialité.
+Disponibilité des API : La récupération des données de performance dépend de l'accès aux API de jeu (Riot Games, Valorant Tracker, etc.).  
+Performance de l'Overlay : L'overlay doit être léger pour ne pas impacter la performance du jeu.  
+Confidentialité des Données : La gestion des données utilisateur devra respecter les standards de sécurité et de confidentialité.  
 ## 7. Conclusion
 Ce projet vise à créer une application de matchmaking pour les joueurs en ligne, offrant une expérience utilisateur fluide et communautaire, et facilitant la recherche de partenaires de jeu. L’intégration des statistiques en temps réel enrichira la précision des recommandations et optimisera la création d’équipes équilibrées.
