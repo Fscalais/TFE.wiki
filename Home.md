@@ -9,32 +9,32 @@ Permettre aux utilisateurs de trouver des partenaires de jeu en fonction de leur
 Fournir une interface inspirée des réseaux sociaux pour renforcer l’aspect communautaire et encourager les interactions.
 ## 2. Fonctionnalités Principales
 ### 2.1 Détection et Lancement Automatique
-Description : Détecter automatiquement le lancement du jeu (ex. Valorant) et afficher l'overlay sans action supplémentaire de l'utilisateur.
+Description : Détecter automatiquement le lancement du jeu (ex. Valorant) et afficher l'overlay sans action supplémentaire de l'utilisateur.  
 Objectif : Simplifier l'expérience utilisateur et rendre l’overlay directement accessible au moment du lancement du jeu.
 ### 2.2 Système de Profil Utilisateur
-Description : Permettre aux joueurs de créer et personnaliser leur profil, incluant leurs préférences de jeu, niveau de compétence, rôle, etc.
+Description : Permettre aux joueurs de créer et personnaliser leur profil, incluant leurs préférences de jeu, niveau de compétence, rôle, etc.  
 Objectif : Faciliter le matchmaking en regroupant des joueurs aux compétences et intérêts similaires.
 ### 2.3 Recherche et Matchmaking
-Description : Intégrer un système de matchmaking qui recommande des partenaires potentiels basés sur des critères tels que le niveau de compétence, le rang, et les préférences de jeu.
+Description : Intégrer un système de matchmaking qui recommande des partenaires potentiels basés sur des critères tels que le niveau de compétence, le rang, et les préférences de jeu.  
 Objectif : Améliorer la précision du matchmaking et optimiser l’expérience des utilisateurs.
 ### 2.4 Statistiques de Jeu en Temps Réel
-Description : Récupérer et afficher les statistiques des joueurs grâce à une intégration avec l’API officielle de Riot Games ou d’autres sources de données tierces (ex : Valorant Tracker).
+Description : Récupérer et afficher les statistiques des joueurs grâce à une intégration avec l’API officielle de Riot Games ou d’autres sources de données tierces (ex : Valorant Tracker).  
 Objectif : Fournir aux utilisateurs des informations précises sur les performances potentielles de leurs partenaires de jeu.
 ### 2.5 Notifications et Invitations
-Description : Notifier les utilisateurs lorsque de nouveaux partenaires sont trouvés ou lorsqu’ils reçoivent une invitation à rejoindre une partie.
+Description : Notifier les utilisateurs lorsque de nouveaux partenaires sont trouvés ou lorsqu’ils reçoivent une invitation à rejoindre une partie.  
 Objectif : Assurer une communication fluide et en temps réel pour une meilleure coordination des équipes.
 ## 3. Technologies et Outils
 Front-end
-Technologie : React
+Technologie : React  
 Description : Utilisation de React pour développer une interface utilisateur dynamique et interactive qui s’intègre bien avec les exigences visuelles modernes et ergonomiques.
 Back-end
-Technologie : Node.js avec Express.js
+Technologie : Node.js avec Express.js  
 Description : Mise en place d’une API pour gérer les fonctionnalités de matchmaking, de profil utilisateur, et de statistiques de jeu en temps réel.
-Base de Données
-Technologie : MongoDB
+Base de Données  
+Technologie : MongoDB  
 Description : MongoDB pour un stockage flexible et non structuré des profils utilisateur et des historiques de matchmaking.
-Intégration API
-API : API officielle de Riot Games et/ou API Valorant Tracker
+Intégration API  
+API : API officielle de Riot Games et/ou API Valorant Tracker  
 Description : Récupération des statistiques et performances des joueurs pour enrichir l’expérience de matchmaking.
 ## 4. Architecture de l’Application
 Front-end (React) : L’interface utilisateur sera conçue pour être fluide et responsive, inspirée des réseaux sociaux. Les composants incluront :
