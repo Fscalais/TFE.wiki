@@ -31,7 +31,7 @@ Description : Notifier les utilisateurs lorsque de nouveaux partenaires sont tro
 Objectif : Assurer une communication fluide et en temps réel pour une meilleure coordination des équipes.  
 ### 2.6 Système de confiance et chat intégré  
 
-Description : Ajouter un système de points de confiance basé sur les évaluations des joueurs après une partie. Intégrer un chat interne pour échanger avec les coéquipiers potentiels.
+Description : Ajouter un système de points de confiance basé sur les évaluations des joueurs après une partie. Intégrer un chat interne pour échanger avec les coéquipiers potentiels.  
 Objectif : Encourager une bonne ambiance et améliorer la coordination avant une partie.
 ## 3. Technologies et Outils
 Front-end
