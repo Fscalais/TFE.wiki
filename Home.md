@@ -3,14 +3,14 @@
 ### Contexte
 L’industrie du jeu en ligne est en pleine croissance, et les joueurs cherchent de plus en plus à former des équipes pour maximiser leur expérience de jeu et leur performance. Les outils de matchmaking actuels manquent souvent d’ergonomie ou sont externes aux jeux eux-mêmes. Mon projet propose une solution de matchmaking sous forme d'overlay qui se lance automatiquement au démarrage du jeu et aide les utilisateurs à trouver des partenaires de jeu en fonction de critères personnalisés (statistiques, niveau, rôle, etc.). L'intérêt étant de trouver des coéquipiers avant de lancer une partie pour profiter pleinement du jeu d'équipe. 
 
-### Objectifs
+### Objectifs  
+* Réaliser une étude préalable auprès de la communauté cible via un sondage pour identifier les critères essentiels du matchmaking.  
+
 * Créer une application capable d'afficher une superposition de matchmaking pour les jeux en ligne.
 
 * Permettre aux utilisateurs de trouver des partenaires de jeu en fonction de leurs préférences.
 
 * Fournir une interface inspirée des réseaux sociaux pour renforcer l'aspect communautaire et encourager les interactions.
-
-* Réaliser une étude préalable auprès de la communauté cible via un sondage pour identifier les critères essentiels du matchmaking.
 
 * Proposer un système d'évaluation de la fiabilité des joueurs (points de confiance donnés par la communauté).  
 ## 2. Fonctionnalités Principales
