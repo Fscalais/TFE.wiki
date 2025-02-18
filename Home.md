@@ -24,11 +24,15 @@ Objectif : Faciliter le matchmaking en regroupant des joueurs aux compétences e
 Description : Intégrer un système de matchmaking qui recommande des partenaires potentiels basés sur des critères tels que le niveau de compétence, le rang, et les préférences de jeu. Ce sera un matchmaking en temps-réel et basé sur des critères ou pas (aux choix).    
 Objectif : Améliorer la précision du matchmaking et optimiser l’expérience des utilisateurs.
 ### 2.4 Statistiques de Jeu en Temps Réel
-Description : Récupérer et afficher les statistiques des joueurs grâce à une intégration avec l’API officielle de Riot Games ou d’autres sources de données tierces (ex : Valorant Tracker).  
+Description : Récupérer et afficher les statistiques des joueurs grâce à une intégration avec l’API officielle de Riot Games ou d’autres sources de données tierces (ex : Valorant Tracker). Les statistiques seront mises à jour toutes les heures.    
 Objectif : Fournir aux utilisateurs des informations précises sur les performances potentielles de leurs partenaires de jeu.
 ### 2.5 Notifications et Invitations
 Description : Notifier les utilisateurs lorsque de nouveaux partenaires sont trouvés ou lorsqu’ils reçoivent une invitation à rejoindre une partie.  
-Objectif : Assurer une communication fluide et en temps réel pour une meilleure coordination des équipes.
+Objectif : Assurer une communication fluide et en temps réel pour une meilleure coordination des équipes.  
+### 2.6 Système de confiance et chat intégré  
+
+Description : Ajouter un système de points de confiance basé sur les évaluations des joueurs après une partie. Intégrer un chat interne pour échanger avec les coéquipiers potentiels.
+Objectif : Encourager une bonne ambiance et améliorer la coordination avant une partie.
 ## 3. Technologies et Outils
 Front-end
 Technologie : React  
