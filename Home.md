@@ -45,7 +45,10 @@ Technologie : MongoDB
 Description : MongoDB pour un stockage flexible et non structuré des profils utilisateur et des historiques de matchmaking.
 Intégration API  
 API : API officielle de Riot Games et/ou API Valorant Tracker  
-Description : Récupération des statistiques et performances des joueurs pour enrichir l’expérience de matchmaking.
+Description : Récupération des statistiques et performances des joueurs pour enrichir l’expérience de matchmaking.  
+Overlay  
+Electron.js  
+Pour l'overlay et la détection des jeux lancer via un script Node.js. Plus sécurisé et personnalisable. Ce sera une fenêtre transparente et elle sera au dessus du jeu.  
 ## 4. Architecture de l’Application
 Front-end (React) : L’interface utilisateur sera conçue pour être fluide et responsive, inspirée des réseaux sociaux. Les composants incluront :
 
