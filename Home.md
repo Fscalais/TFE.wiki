@@ -21,7 +21,7 @@ Objectif : Simplifier l'expérience utilisateur et rendre l’overlay directemen
 Description : Permettre aux joueurs de créer et personnaliser leur profil, incluant leurs préférences de jeu, niveau de compétence, rôle, etc.  
 Objectif : Faciliter le matchmaking en regroupant des joueurs aux compétences et intérêts similaires.
 ### 2.3 Recherche et Matchmaking
-Description : Intégrer un système de matchmaking qui recommande des partenaires potentiels basés sur des critères tels que le niveau de compétence, le rang, et les préférences de jeu.  
+Description : Intégrer un système de matchmaking qui recommande des partenaires potentiels basés sur des critères tels que le niveau de compétence, le rang, et les préférences de jeu. Ce sera un matchmaking en temps-réel et basé sur des critères ou pas (aux choix).    
 Objectif : Améliorer la précision du matchmaking et optimiser l’expérience des utilisateurs.
 ### 2.4 Statistiques de Jeu en Temps Réel
 Description : Récupérer et afficher les statistiques des joueurs grâce à une intégration avec l’API officielle de Riot Games ou d’autres sources de données tierces (ex : Valorant Tracker).  
